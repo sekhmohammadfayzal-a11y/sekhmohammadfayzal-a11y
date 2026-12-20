@@ -43,7 +43,7 @@ Python • MySQL • Pandas • Seaborn • Power BI • DAX • GitHub Actions
 
 **Key Business Findings**
 
-Analysis of 2,100 synthetic banking transactions revealed the following.
+Analysis of 2,100 synthetic transactions and 220 loan application records revealed the following findings.
 
 | Business Metric | Result |
 |---|---:|
